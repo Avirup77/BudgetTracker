@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Budget Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>💎 Smart Budget Tracker</h1>
+        <p>Track • Analyze • Improve</p>
+    </header>
+
+    <!-- Summary Cards -->
+    <div class="summary">
+        <div class="card income">
+            <h3>Total Income</h3>
+            <p id="total-income">$0.00</p>
+        </div>
+
+        <div class="card expense">
+            <h3>Total Expense</h3>
+            <p id="total-expense">$0.00</p>
+        </div>
+
+        <div class="card balance">
+            <h3>Balance</h3>
+            <p id="balance">$0.00</p>
+        </div>
+    </div>
+
+    <!-- Form -->
+    <div class="glass form-section">
+        <h2>Add Transaction</h2>
+        <form id="transaction-form">
+            <input type="text" id="description" placeholder="Description" required>
+            <input type="number" id="amount" placeholder="Amount" step="0.01" required>
+
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <button type="submit">Add</button>
+        </form>
+    </div>
+
+    <!-- Transactions -->
+    <div class="glass list-section">
+        <h2>Transactions</h2>
+        <ul id="transaction-list"></ul>
+    </div>
+
+    <!-- Chart -->
+    <div class="glass chart-section">
+        <h2>Expense Breakdown</h2>
+        <canvas id="expenseChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
